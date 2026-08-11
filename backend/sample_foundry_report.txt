@@ -1,0 +1,37 @@
+
+CASTCARE FOUNDRY INSPECTION & PRODUCTION REPORT
+================================================
+Date: 2026-08-04
+Shift: Night Shift
+Plant: Factory Unit 2 (Foundry Floor)
+Furnace Number: Furnace F-04
+Machine Used: Molding Press M-12
+
+PRODUCT DETAILS:
+Part Name: Brake Drum SG Iron
+Part Number: BD-4592
+Drawing Number: DWG-BD-2024-C
+Heat Number: HT-8821
+Batch Number: Batch 245
+Material Grade: EN-GJL-250 / FG260 Cast Iron
+Production Quantity: 450 units
+
+CHEMICAL COMPOSITION REPORT:
+Carbon (C): 3.55%
+Silicon (Si): 2.15%
+Manganese (Mn): 0.65%
+Sulphur (S): 0.08%
+Phosphorus (P): 0.04%
+
+QUALITY & DEFECT ANALYSIS:
+Rejection Rate: 4.2% (19 units rejected)
+Primary Defect Found: Shrinkage Porosity at Riser Neck
+Root Cause: Inadequate riser size and molten metal poured at lower temperature (1380 deg C instead of 1420 deg C).
+Hardness Values: 210 HB - 225 HB (Passed)
+Tensile Strength: 265 MPa
+
+MAINTENANCE & DOWNTIME:
+Machine M-12 experienced 45 minutes of unexpected hydraulic pressure drop.
+Spare Parts Changed: Hydraulic Seal Kit (SK-450).
+Repair Cost: INR 4,500.
+Recommended Preventive Maintenance: Check hydraulic pump pressure every 50 operating hours.

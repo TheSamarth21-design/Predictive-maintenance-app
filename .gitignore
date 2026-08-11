@@ -1,0 +1,55 @@
+# Dependencies
+node_modules/
+.venv/
+venv/
+env/
+.pub-cache/
+.pub/
+
+# Environment / Credentials
+.env
+*.env
+
+# IDE / Editor
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Python runtime / caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Backend runtime data
+backend/uploads/
+backend/chroma_data/
+backend/*.db
+*.sqlite
+*.sqlite3
+
+# Flutter / Frontend runtime
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+frontend/foundry_floor/build/
+frontend/foundry_floor/.dart_tool/
+frontend/foundry_floor/.flutter-plugins
+frontend/foundry_floor/.flutter-plugins-dependencies
+frontend/foundry_floor/android/app/debug
+frontend/foundry_floor/android/app/profile
+frontend/foundry_floor/android/app/release
+
+# Logs
+*.log
